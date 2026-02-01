@@ -1,0 +1,7 @@
+/* App Specific Styles */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Page Transitions or Global Component Styles can go here */
